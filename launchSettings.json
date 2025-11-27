@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "Docker Compose": {
+      "commandName": "DockerCompose",
+      "commandVersion": "1.0",
+      "serviceActions": {
+        "products-svc": "StartDebugging",
+        "users-svc": "StartDebugging",
+        "yarp-gateway": "StartDebugging",
+        "products.api": "StartDebugging",
+        "users.api": "StartDebugging",
+        "yarp.gateway": "StartDebugging"
+      }
+    }
+  }
+}
